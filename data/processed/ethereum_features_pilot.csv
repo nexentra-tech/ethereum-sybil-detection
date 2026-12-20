@@ -1,0 +1,11 @@
+wallet_address,tx_count,incoming_tx_count,outgoing_tx_count,unique_senders,unique_receivers,activity_span_days,avg_tx_value_eth,tx_per_active_day,first_tx_timestamp,last_tx_timestamp,observation_cutoff_utc,label,label_source,label_confidence
+0xa087ddd87f06af37aa0443d0e74ac6f0f323baab,3,1,2,1,2,0.0061,0.10684364,3.0,1641036816,1641037341,2022-04-30T23:59:59Z,1,Hop eliminatedSybilAttackers.csv,hop_labeled_sybil
+0x71d8c525fea9ca23ed6882db1f868750e15f0ab0,90,19,71,6,41,228.6575,0.12550347,0.3936,1631390335,1651146346,2022-04-30T23:59:59Z,1,Hop eliminatedSybilAttackers.csv,hop_labeled_sybil
+0xb44a2b76e8294813f770cd06313c91d1662f51c5,68,20,50,10,36,262.5917,1.53279041,0.25896,1622620341,1645308263,2022-04-30T23:59:59Z,1,Hop eliminatedSybilAttackers.csv,hop_labeled_sybil
+0x7a40c4b21a9c2b346f16b7c33979e6a200b8ca99,85,9,77,4,62,1337.7628,0.16307773,0.06354,1533918132,1649500836,2022-04-30T23:59:59Z,1,Hop eliminatedSybilAttackers.csv,hop_labeled_sybil
+0xff71329180915bcabd0254c22c44350c8ccca4b9,3,1,2,1,2,0.0611,0.26232474,3.0,1646959257,1646964532,2022-04-30T23:59:59Z,1,Hop eliminatedSybilAttackers.csv,hop_labeled_sybil
+0x8f4ef6c632bd96df3780989d5ad4549eda6103de,100,13,88,8,39,315.4168,0.25533044,0.31704,1623471328,1650723342,2022-04-30T23:59:59Z,0,Hop eligibleAddresses.txt minus Hop eliminatedSybilAttackers.csv,presumed_control_not_verified_benign
+0xfc605de092bc6e0201569034d12f983d9ae5b124,5,1,4,1,4,0.0847,0.3,5.0,1637508770,1637516089,2022-04-30T23:59:59Z,0,Hop eligibleAddresses.txt minus Hop eliminatedSybilAttackers.csv,presumed_control_not_verified_benign
+0xab12253171a0d73df64b115cd43fe0a32feb9daa,579,10,570,9,280,377.9458,0.07640893,1.53197,1618500262,1651154780,2022-04-30T23:59:59Z,0,Hop eligibleAddresses.txt minus Hop eliminatedSybilAttackers.csv,presumed_control_not_verified_benign
+0x2b21106bd189ccc9b0a9a74e75446cbdb1c611dc,3,1,2,1,2,0.0181,0.00133333,3.0,1647413233,1647414798,2022-04-30T23:59:59Z,0,Hop eligibleAddresses.txt minus Hop eliminatedSybilAttackers.csv,presumed_control_not_verified_benign
+0x1b133343e87c59b9433c728528a415ec4fd249df,357,11,352,5,64,472.9861,0.10982937,0.75478,1606150811,1647016811,2022-04-30T23:59:59Z,0,Hop eligibleAddresses.txt minus Hop eliminatedSybilAttackers.csv,presumed_control_not_verified_benign
